@@ -21,6 +21,10 @@ the notes of the version's GitHub Release.
 
 - The SDK `@gladysassistant/integration-sdk` was already at its latest version (0.16.1).
 
+### Fixed
+
+- The _Engraver address_ setting now uses the `string` field type, which the store accepts (`text` was rejected).
+
 ### Removed
 
 - The template demo devices, scenes, widget and weather driver.

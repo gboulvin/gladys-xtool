@@ -33,7 +33,7 @@
     },
     {
       "key": "host",
-      "type": "text",
+      "type": "string",
       "label": {
         "en": "Engraver address",
         "fr": "Adresse du graveur",
