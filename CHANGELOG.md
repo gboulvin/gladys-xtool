@@ -13,5 +13,16 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the xTool integration, created from the Gladys JavaScript template.
+- Local monitoring of an xTool laser engraver (no cloud): a device with the _Connected_, _Job in progress_ and _Status_ features, read at a configurable interval, for D series (D1, D1 Pro) and newer (M1, F1, P2, S1) models.
+- Scene triggers _Job started_, _Job finished_, _Machine error_ and _Engraver offline_, the _Read the engraver status_ scene action, the _Laser engraver_ dashboard widget and a _Test the connection_ button.
+- English, French, German and Spanish manifest texts and documentation, and a new cover.
+
+### Changed
+
+- The SDK `@gladysassistant/integration-sdk` was already at its latest version (0.16.1).
+
+### Removed
+
+- The template demo devices, scenes, widget and weather driver.
 
 [Unreleased]: https://github.com/gboulvin/gladys-xtool/commits/main
