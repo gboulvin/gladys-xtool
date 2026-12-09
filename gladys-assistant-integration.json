@@ -8,8 +8,8 @@
     "de": "Überwachen Sie Ihren xTool-Laser lokal: Status, Aufträge und Warnungen",
     "es": "Supervisa tu grabador láser xTool en local: estado, trabajos y alertas"
   },
-  "version": "1.0.0",
-  "docker_image": "ghcr.io/gboulvin/gladys-xtool:1.0.0",
+  "version": "1.1.0",
+  "docker_image": "ghcr.io/gboulvin/gladys-xtool:1.1.0",
   "gladys_version": ">=5.1.0",
   "cover_image": "https://raw.githubusercontent.com/gboulvin/gladys-xtool/main/cover.png",
   "categories": ["leisure"],

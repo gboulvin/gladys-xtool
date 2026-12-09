@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-09
+
 ### Added
 
 - First version of the xTool integration, created from the Gladys JavaScript template.
@@ -29,4 +31,5 @@ the notes of the version's GitHub Release.
 
 - The template demo devices, scenes, widget and weather driver.
 
-[Unreleased]: https://github.com/gboulvin/gladys-xtool/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-xtool/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-xtool/releases/tag/v1.1.0
