@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1f3a"/>
+      <stop offset="1" stop-color="#143a6b"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff3b30"/>
+      <stop offset="1" stop-color="#ff8a65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="534" fill="url(#bg)"/>
+  <!-- gantry of the engraver -->
+  <rect x="150" y="120" width="500" height="26" rx="13" fill="#2f7de1"/>
+  <rect x="340" y="110" width="120" height="86" rx="14" fill="#e8eef7"/>
+  <rect x="368" y="196" width="64" height="34" rx="8" fill="#9fb3cc"/>
+  <!-- laser beam and spark -->
+  <rect x="396" y="230" width="8" height="82" fill="url(#beam)"/>
+  <circle cx="400" cy="318" r="16" fill="#ffb199" opacity="0.5"/>
+  <circle cx="400" cy="318" r="8" fill="#fff4ee"/>
+  <!-- engraved plate -->
+  <rect x="190" y="320" width="420" height="30" rx="6" fill="#c9a26b"/>
+  <path d="M250 335 H350" stroke="#7a5a2c" stroke-width="4" stroke-linecap="round"/>
+  <!-- name -->
+  <text x="400" y="440" font-family="DejaVu Sans, Arial, sans-serif" font-size="84" font-weight="700" fill="#ffffff" text-anchor="middle">xTool</text>
+  <text x="400" y="484" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#9fc3f5" text-anchor="middle">Laser engravers</text>
+</svg>
